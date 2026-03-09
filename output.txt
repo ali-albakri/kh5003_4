@@ -1,0 +1,12 @@
+| Deadlock Detection |
+
+Processes: 6
+Resource Types: 4
+
+Available Resources:
+R0: 10
+R1: 6
+R2: 7
+R3: 5
+
+- No Deadlock Detected -
